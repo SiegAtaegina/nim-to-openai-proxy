@@ -68,6 +68,7 @@ If your requested model fails, the proxy automatically tries:
 4. `mistralai/mistral-nemotron`
 5. `nvidia/nemotron-3-super-120b-a12b`
 
+
 All fallbacks are non-Chinese-hosted to avoid filter interruption mid-scene. These can be changed, but i found that these four work best as fallbacks.
 
 ### Auth Guide
